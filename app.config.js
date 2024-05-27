@@ -56,7 +56,7 @@ const commonConfig = {
       bundleIdentifier: "com.relipos.Emenu"
     },
     android: {
-      versionCode: 47,
+      versionCode: 48,
       package: "com.relipos.Emenu",
       "permissions": [
         "ACCESS_COARSE_LOCATION",

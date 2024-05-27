@@ -4,7 +4,6 @@ import { ENDPOINT_URL } from '../config/constants';
 import { serialize, formatDate1 } from '../services/util';
 import * as Permissions from 'expo-permissions';
 import * as Notifications from 'expo-notifications';
-import { loginData } from '../data/login';
 import Constants from 'expo-constants';
 
 export const getToken = async () => {
