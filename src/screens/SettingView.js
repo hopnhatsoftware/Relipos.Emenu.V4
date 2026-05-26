@@ -28,7 +28,6 @@ import { GetPosList, loadPosConfig } from '../services';
 import { setCustomText } from 'react-native-global-props';
 import FormStyle from '../styles/form';
 import Question from '../components/Question';
-import * as Permissions from 'expo-permissions';
 const SCREEN_WIDTH = Dimensions.get('window').width;
 const SCREEN_HEIGHT = Dimensions.get('window').height;
 const Bordy={width:SCREEN_WIDTH > SCREEN_HEIGHT ? SCREEN_WIDTH : SCREEN_HEIGHT,height:SCREEN_HEIGHT < SCREEN_WIDTH ? SCREEN_HEIGHT : SCREEN_WIDTH};

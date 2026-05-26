@@ -89,7 +89,17 @@ const commonConfig = {
       "eas": {
         "projectId": "51ced16b-2562-41bf-8cfd-e4c8c12e1dce"
       }
-    }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",
+          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone",
+          "recordAudioAndroid": true
+        }
+      ]
+    ]
   
 };
 
