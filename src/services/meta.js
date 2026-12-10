@@ -6,8 +6,9 @@ export const GetPosList = async () => {
   let endpoint = await _retrieveData('APP@BACKEND_ENDPOINT', JSON.stringify(ENDPOINT_URL));
   endpoint = JSON.parse(endpoint);
   endpoint = endpoint.replace("/api/", "").replace("/api", "");
-  endpoint=endpoint+'/api'
+  endpoint = endpoint + '/api'
   const URL = endpoint + "/Config/PosList";
+  console.log("URL: " + URL)
   return fetch(URL, {
     method: 'GET',
     headers: {
@@ -23,7 +24,7 @@ export const loadPosConfig = async (posId) => {
   let endpoint = await _retrieveData('APP@BACKEND_ENDPOINT', JSON.stringify(ENDPOINT_URL));
   endpoint = JSON.parse(endpoint);
   endpoint = endpoint.replace("/api/", "").replace("/api", "");
-  endpoint=endpoint+'/api'
+  endpoint = endpoint + '/api'
   const URL = endpoint + "/Config/getAllConfig?posId=" + posId;
   return fetch(URL, {
     method: 'GET',
